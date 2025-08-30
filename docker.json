@@ -1,0 +1,14 @@
+{
+  "data-root": "/home/daddy/apps/docker/data",
+  "exec-root": "/home/daddy/apps/docker/tmp",
+  "log-driver": "json-file",
+  "log-format": "text",
+  "log-level": "info",
+  "log-opts": {
+    "max-file": "3",
+    "max-size": "10m"
+  },
+  "max-concurrent-downloads": 3,
+  "max-concurrent-uploads": 5,
+  "max-download-attempts": 3
+}
